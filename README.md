@@ -16,7 +16,7 @@ The objective is to demonstrate how raw transactional data can be transformed in
 
 This repository contains two main Excel workbooks:
 
-### 1. Raw Sales Dashboard Data (`Sales Dashboard.xlsx`)
+### 1. Raw Sales Dashboard Data (`Raw Sales Dashboard Data.xlsx`)
 
 This is the original Excel workbook containing the raw data obtained from the Kaggle dataset.
 
@@ -29,7 +29,7 @@ It includes the source datasets used for the analysis:
 
 This workbook serves as the original data source and remains separate from the processed dashboard.
 
-### 2. Fixed Sales Dashboard (`Vegetable_Sales_Dashboard_Completed.xlsx`)
+### 2. Fixed Sales Dashboard (`Completed Vegetable Sales Dashboard.xlsx`)
 
 This workbook contains the processed and improved version of the original sales data.
 
